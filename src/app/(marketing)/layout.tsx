@@ -1,3 +1,4 @@
+import { AppNavMenu } from "@/components/app-nav";
 import { Header } from "@/components/header";
 import { Main } from "@/components/main";
 import { ProfileDropdown } from "@/components/profile-dropdown";
@@ -12,7 +13,7 @@ export default function MarketingLayout({
   return (
     <div className="min-h-screen">
       <Header>
-        <TopNav links={topNav} />
+        <AppNavMenu />
         <div className="ms-auto flex items-center space-x-4">
           <Search />
           <ProfileDropdown />
@@ -22,30 +23,3 @@ export default function MarketingLayout({
     </div>
   );
 }
-
-const topNav = [
-  {
-    title: "Overview",
-    href: "dashboard/overview",
-    isActive: true,
-    disabled: false,
-  },
-  {
-    title: "Customers",
-    href: "dashboard/customers",
-    isActive: false,
-    disabled: true,
-  },
-  {
-    title: "Products",
-    href: "dashboard/products",
-    isActive: false,
-    disabled: true,
-  },
-  {
-    title: "Settings",
-    href: "dashboard/settings",
-    isActive: false,
-    disabled: true,
-  },
-];
